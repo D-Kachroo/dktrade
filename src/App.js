@@ -44,7 +44,7 @@ export default function App() {
   ];
 
   const extracurriculars = [
-    { name: 'Junior Executive (Quant Finance Club)', period: 'Jan. 2026 - Present', icon: Code },
+    { name: 'Executive Member (Waterloo Quant Club)', period: 'Jan. 2026 - Present', icon: Code },
     { name: 'Vice-President of Investments (Fintech Club)', period: 'Oct. 2025 - Apr. 2026', icon: TrendingUp },
     { name: 'Quantitative Analyst (Stocks Club)', period: 'Sept. 2025 - Dec. 2025', icon: BarChart3 }
   ];
@@ -61,10 +61,10 @@ export default function App() {
   const experiences = [
     { 
       company: 'Royal Bank of Canada (RBC)', 
-      role: 'Investment Research Analyst', 
+      role: 'Global Investment Analyst', 
       period: 'May 2026 - August 2026',    
       location: 'Toronto, Ontario, Canada',
-      description: '• I analyzed ~5K transactions across 300+ client accounts in PostgreSQL and Excel VBA to monitor asset volumes & cash balances. • Built 6 dashboards in Tableau and Power BI to track unrealized P&L for 250+ global securities using Python and RBC Assist Pro. • Validated 20K+ investment holdings and Bloomberg Terminal data with 98.3% accuracy to support ~$10M in portfolio balancing.',
+      description: '• Analyzed 3K+ alternative investment strategies in Python using Bloomberg Terminal data to backtest 10-year PnL for a $50M portfolio • Updated Excel VBA reports based on PostgreSQL & Oracle datasets to monitor global forex rates, commodity ETFs, and PE valuations • Processed ~2M rows a day from order books to track slippage across $4.5B of multi-asset volume for the centralized trading desk • Quantified risk exposure for hedge funds in C++ to model exchange-traded derivatives under a 95% Value at Risk (VaR) framework',
       tech: ['Python', 'RBC Assist Pro', 'PostgreSQL', 'Bloomberg Terminal', 'Tableau', 'Excel VBA'],
       achievements: ['Developed 40+ internal PIM reports', 'Evaluated securities across 12 market sectors', 'Improved VaR risk management by 18%']
     },
@@ -73,7 +73,7 @@ export default function App() {
       role: 'AI/ML Data Scientist', 
       period: 'April 2025 - September 2025',
       location: 'Ridgefield Park, New Jersey, USA',
-      description: '• I wrote monthly QA scripts to audit model outputs, debug errors, and track BI metrics (x4) with Tableau, using Python, SQL, and R. • Processed 200+ AI evaluation tasks daily related to DaaS validation, A/B testing, and GT labelling across >30,000 data samples. • Computed precision@k, recall, and NDCG on ~10K samples to boost ML model accuracy by 15%+ and guide 6 retraining cycles.',
+      description: '• Wrote Python and R scripts to review outputs for LLMs, log timeout errors in NoSQL databases, and launch dashboards on Power BI • Evaluated workflows for AI agents using rule-based validation and A/B testing to verify model accuracy within 300K+ data records • Calculated F1 scores, p-values, & Cohen’s kappa (κ) across ~10K cases to help improve prediction accuracy by 15% over 6 weeks',
       tech: ['Python', 'Pandas', 'NumPy', 'R', 'Data Visualization'],
       achievements: ['Processed 500K+ data points', 'Reduced annotation errors by 40%', 'Implemented automated QC pipeline']
     },
@@ -82,7 +82,7 @@ export default function App() {
       role: 'Financial Risk & Strategy Intern', 
       period: 'June 2025 - September 2025',
       location: 'Vancouver, British Columbia, Canada',
-      description: '• I examined the financial records of ~150 SMBs by calculating EBITDA margins, debt-to-equity (D/E) ratios, liquidity, and ROI metrics. • Developed an AI + ML software with 5K+ data points to evaluate business credit score ratings, using Matplotlib and scikit-learn. • Measured financial risk via 4+ KPIs such as price-to-earnings (P/E), income variance, cash-flow volatility, and market stress tests.',
+      description: '• Examined the financial records of 150+ SMBs by calculating EBITDA margins, debt-to-equity (D/E) ratios, liquidity, and profit metrics • Built an ML-based risk model using scikit-learn with ~500K data points to evaluate credit scores and visualize trends in Matplotlib • Measured financial health using 4+ KPIs such as the Altman Z-Score, income variance, cash-flow volatility, & sales growth rate (SGR)',
       tech: ['Excel', 'MySQL', 'Power BI', 'Fundamental Analysis'],
       achievements: ['Generated 15+ market analysis reports', 'Built predictive models with 85% accuracy', 'Presented strategies to C-suite executives']
     }
